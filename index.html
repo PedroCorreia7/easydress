@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Easy Dress | Moda mais perto de você</title>
+<meta name="description" content="A Easy Dress está criando uma nova experiência para conectar pessoas às lojas e produtos que procuram. Em breve." />
+<meta name="author" content="Easy Dress" />
+<meta name="theme-color" content="#0F0F0F" />
+<link rel="canonical" href="https://www.easydress.com.br" />
+<meta property="og:site_name" content="Easy Dress" />
+<meta property="og:title" content="Easy Dress | Moda mais perto de você" />
+<meta property="og:description" content="Uma nova forma de encontrar moda está chegando. Acompanhe o lançamento da Easy Dress." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.easydress.com.br" />
+<meta property="og:locale" content="pt_BR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Easy Dress | Moda mais perto de você" />
+<meta name="twitter:description" content="Uma nova forma de encontrar moda está chegando. Acompanhe o lançamento da Easy Dress." />
+<link rel="icon" href="/favicon.ico" type="image/x-icon" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" />
+<style>
+  :root{
+    --brand:#fe4d01;
+    --bg:#0F0F0F;
+    --font-sans:"Inter",ui-sans-serif,system-ui,sans-serif;
+    --font-display:"Manrope","Inter",ui-sans-serif,system-ui,sans-serif;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;border:0 solid rgba(255,255,255,.08)}
+  html,body{background:var(--bg);color:#fff;font-family:var(--font-sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  button{font:inherit;color:inherit;background:none;cursor:pointer}
+  .brand{color:var(--brand)}
+  .container{max-width:1200px;margin:0 auto;padding:0 20px}
+  @media(min-width:640px){.container{padding:0 32px}}
+
+  /* Header */
+  .header{position:fixed;inset:0 0 auto 0;z-index:50;border-bottom:1px solid rgba(255,255,255,.06);background:rgba(15,15,15,.6);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+  .header-inner{max-width:1280px;margin:0 auto;height:80px;padding:0 20px;display:flex;align-items:center;justify-content:space-between}
+  @media(min-width:640px){.header-inner{padding:0 32px}}
+  .logo{height:40px;width:auto}
+  @media(min-width:640px){.logo{height:48px}}
+  .nav{display:flex;align-items:center;gap:8px}
+  @media(min-width:640px){.nav{gap:12px}}
+  .icon-btn{display:inline-flex;align-items:center;justify-content:center;height:36px;width:36px;border-radius:999px;border:1px solid rgba(255,255,255,.10);color:rgba(255,255,255,.75);transition:all .3s}
+  .icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+  .ghost-btn{display:none;height:36px;align-items:center;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.10);font-size:12px;font-weight:500;letter-spacing:.08em;color:rgba(255,255,255,.85);transition:all .3s}
+  .ghost-btn:hover{border-color:rgba(255,255,255,.25);color:#fff}
+  @media(min-width:640px){.ghost-btn{display:inline-flex}}
+
+  /* Hero */
+  .hero{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;min-height:92svh;overflow:hidden;padding:112px 0 80px}
+  @media(min-width:640px){.hero{padding:128px 0 96px}}
+  .hero-content{position:relative;z-index:10;max-width:768px;margin:0 auto;text-align:center;padding:0 20px}
+  @media(min-width:640px){.hero-content{padding:0 32px}}
+  .badge{display:inline-flex;align-items:center;gap:8px;border-radius:999px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.02);padding:6px 12px;backdrop-filter:blur(4px)}
+  .dot-wrap{position:relative;display:inline-flex;height:6px;width:6px}
+  .dot-ping{position:absolute;inset:0;border-radius:999px;background:var(--brand);opacity:.75;animation:ed-pulse-dot 2.2s ease-in-out infinite}
+  .dot{position:relative;height:6px;width:6px;border-radius:999px;background:var(--brand)}
+  .badge-label{font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+  h1.hero-title{font-family:var(--font-display);margin:32px auto 0;max-width:18ch;font-size:clamp(2.5rem,7vw,4.25rem);font-weight:600;line-height:1.02;letter-spacing:-.02em}
+  .hero-lead{margin:28px auto 0;max-width:36rem;font-size:clamp(15px,1.6vw,18px);line-height:1.6;color:rgba(255,255,255,.7)}
+  .hero-sub{margin:16px auto 0;max-width:28rem;font-size:14px;color:rgba(255,255,255,.45)}
+  .cta-row{margin-top:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+  @media(min-width:640px){.cta-row{flex-direction:row}}
+  .btn-primary{position:relative;overflow:hidden;display:inline-flex;height:48px;align-items:center;justify-content:center;gap:8px;border-radius:999px;background:var(--brand);color:#0F0F0F;padding:0 28px;font-size:14px;font-weight:600;box-shadow:0 10px 40px -10px rgba(254,77,1,.6);transition:all .3s;width:100%}
+  @media(min-width:640px){.btn-primary{width:auto}}
+  .btn-primary:hover{filter:brightness(1.1);box-shadow:0 16px 50px -10px rgba(254,77,1,.8)}
+  .btn-outline{display:inline-flex;height:48px;align-items:center;justify-content:center;border-radius:999px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.02);padding:0 28px;font-size:14px;font-weight:500;color:rgba(255,255,255,.9);transition:all .3s;width:100%}
+  @media(min-width:640px){.btn-outline{width:auto}}
+  .btn-outline:hover{border-color:rgba(255,255,255,.3);background:rgba(255,255,255,.04)}
+
+  /* Hero visual */
+  .hero-visual{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+  .grid-fade{position:absolute;inset:0;opacity:.4;background-image:linear-gradient(to right,rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(to bottom,rgba(255,255,255,.04) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at center,#000 30%,transparent 75%);mask-image:radial-gradient(ellipse at center,#000 30%,transparent 75%)}
+  .glow{position:absolute;left:50%;top:50%;width:560px;height:560px;transform:translate(-50%,-50%);filter:blur(48px);background:radial-gradient(circle,rgba(254,77,1,.18) 0%,rgba(254,77,1,.05) 45%,transparent 72%)}
+  .orbit{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+  .orbit-slow{animation:ed-orbit-slow 45s linear infinite;opacity:.35}
+  .orbit-rev{animation:ed-orbit-rev 60s linear infinite;opacity:.25}
+  .vignette-top{position:absolute;inset:0 0 auto 0;height:128px;background:linear-gradient(to bottom,#0F0F0F,transparent)}
+  .vignette-bot{position:absolute;inset:auto 0 0 0;height:192px;background:linear-gradient(to bottom,transparent,#0F0F0F)}
+
+  /* Value section */
+  .section{position:relative;border-top:1px solid rgba(255,255,255,.05);padding:80px 0}
+  @media(min-width:640px){.section{padding:112px 0}}
+  .value-head{max-width:640px;margin:0 auto;text-align:center}
+  @media(min-width:640px){.value-head{text-align:left;margin:0}}
+  .kicker{display:flex;align-items:center;gap:12px;justify-content:center}
+  @media(min-width:640px){.kicker{justify-content:flex-start}}
+  .kicker-line{height:1px;width:32px;background:var(--brand)}
+  .kicker-label{font-size:10px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--brand)}
+  .h2{font-family:var(--font-display);margin-top:20px;font-size:clamp(1.875rem,4.5vw,3rem);font-weight:600;line-height:1.05;letter-spacing:-.02em}
+  .lead{margin-top:20px;max-width:36rem;font-size:15px;line-height:1.6;color:rgba(255,255,255,.6)}
+  .value-grid{margin-top:56px;list-style:none;display:grid;gap:1px;overflow:hidden;border-top:1px solid rgba(255,255,255,.1);border-bottom:1px solid rgba(255,255,255,.1)}
+  @media(min-width:640px){.value-grid{margin-top:80px;grid-template-columns:repeat(3,1fr);border:1px solid rgba(255,255,255,.1)}}
+  .value-item{background:#0F0F0F;padding:40px 8px;transition:background-color .5s}
+  @media(min-width:640px){.value-item{padding:56px 40px}}
+  .value-meta{margin-bottom:32px;display:flex;align-items:baseline;gap:16px}
+  .value-num{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;text-transform:uppercase;letter-spacing:.2em;color:var(--brand)}
+  .value-rule{height:1px;flex:1;background:rgba(255,255,255,.1)}
+  .value-title{font-family:var(--font-display);font-size:clamp(1.5rem,2.5vw,1.875rem);font-weight:600;letter-spacing:-.01em}
+  .value-text{margin-top:16px;max-width:28ch;font-size:14px;line-height:1.6;color:rgba(255,255,255,.55)}
+
+  /* Development status */
+  .status-glow{position:absolute;inset:0 0 auto 0;max-width:768px;margin:0 auto;height:224px;filter:blur(48px);background:radial-gradient(ellipse at top,rgba(254,77,1,.10) 0%,transparent 70%);pointer-events:none}
+  .status-inner{position:relative;max-width:768px;margin:0 auto;text-align:center;padding:0 20px}
+  @media(min-width:640px){.status-inner{padding:0 32px}}
+  .status-kicker{font-size:10px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+  .status-badge{margin-top:32px;display:inline-flex;align-items:center;gap:12px;border-radius:999px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.02);padding:8px 16px;backdrop-filter:blur(4px)}
+  .status-dot-wrap{position:relative;display:inline-flex;height:8px;width:8px}
+  .status-dot-ping{position:absolute;inset:0;border-radius:999px;background:var(--brand);opacity:.7;animation:ed-pulse-dot 2.2s ease-in-out infinite}
+  .status-dot{position:relative;height:8px;width:8px;border-radius:999px;background:var(--brand)}
+  .status-badge-label{font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+
+  /* Final CTA */
+  .divider{pointer-events:none;margin:0 auto 64px;height:1px;width:100%;max-width:1200px;background:linear-gradient(to right,transparent,rgba(255,255,255,.15),transparent)}
+  @media(min-width:640px){.divider{margin-bottom:80px}}
+  .cta-final{max-width:768px;margin:0 auto;text-align:center;padding:0 20px}
+  @media(min-width:640px){.cta-final{padding:0 32px}}
+
+  /* Footer */
+  .footer{border-top:1px solid rgba(255,255,255,.05);padding:48px 0}
+  .footer-inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;flex-direction:column;align-items:flex-start;gap:32px}
+  @media(min-width:640px){.footer-inner{padding:0 32px}}
+  @media(min-width:768px){.footer-inner{flex-direction:row;align-items:center;justify-content:space-between}}
+  .footer-brand{display:flex;align-items:center;gap:16px}
+  .footer-logo{height:28px;width:auto}
+  .footer-sep{display:none;height:24px;width:1px;background:rgba(255,255,255,.1)}
+  @media(min-width:640px){.footer-sep{display:block}}
+  .footer-tag{display:none;font-size:11px;text-transform:uppercase;letter-spacing:.18em;color:rgba(255,255,255,.45)}
+  @media(min-width:640px){.footer-tag{display:block}}
+  .footer-links{display:flex;flex-direction:column-reverse;align-items:flex-start;gap:16px}
+  @media(min-width:768px){.footer-links{flex-direction:row;align-items:center;gap:32px}}
+  .footer-copy{font-size:12px;color:rgba(255,255,255,.4)}
+  .footer-nav{display:flex;align-items:center;gap:20px;font-size:12px}
+  .footer-nav a{color:rgba(255,255,255,.7);transition:color .2s}
+  .footer-nav a:hover{color:var(--brand)}
+
+  /* Animations */
+  @keyframes ed-fade-up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes ed-pulse-dot{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(254,77,1,.55)}50%{opacity:.75;box-shadow:0 0 0 10px rgba(254,77,1,0)}}
+  @keyframes ed-orbit-slow{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-50%,-50%) rotate(360deg)}}
+  @keyframes ed-orbit-rev{from{transform:translate(-50%,-50%) rotate(360deg)}to{transform:translate(-50%,-50%) rotate(0)}}
+  .fade-up{animation:ed-fade-up 700ms cubic-bezier(.16,1,.3,1) both}
+  @media(prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  }
+</style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="#top" aria-label="Easy Dress — início">
+        <img class="logo" src="easydress-logo.png" alt="Easy Dress" draggable="false" />
+      </a>
+      <nav class="nav">
+        <a class="icon-btn" href="https://www.instagram.com/easydressbr?igsh=MWlpZnZkZWgyNXR2bw==" target="_blank" rel="noreferrer noopener" aria-label="Instagram da Easy Dress">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a class="ghost-btn" href="https://wa.me/5531987934702?" target="_blank" rel="noreferrer noopener">Fale conosco</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="top" class="hero">
+      <div class="hero-visual" aria-hidden="true">
+        <div class="grid-fade"></div>
+        <div class="glow"></div>
+        <div class="orbit orbit-slow">
+          <svg width="720" height="720" viewBox="0 0 720 720">
+            <defs>
+              <linearGradient id="ring1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#fe4d01" stop-opacity="0.5"/>
+                <stop offset="100%" stop-color="#fe4d01" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <circle cx="360" cy="360" r="340" fill="none" stroke="url(#ring1)" stroke-width="1" stroke-dasharray="2 6"/>
+            <circle cx="700" cy="360" r="3" fill="#fe4d01"/>
+          </svg>
+        </div>
+        <div class="orbit orbit-rev">
+          <svg width="520" height="520" viewBox="0 0 520 520">
+            <circle cx="260" cy="260" r="240" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+            <circle cx="20" cy="260" r="2.5" fill="rgba(255,255,255,0.6)"/>
+            <circle cx="500" cy="260" r="2" fill="rgba(255,255,255,0.35)"/>
+          </svg>
+        </div>
+        <div class="orbit" style="opacity:.6">
+          <svg width="300" height="300" viewBox="0 0 300 300">
+            <circle cx="150" cy="150" r="140" fill="none" stroke="rgba(254,77,1,0.35)" stroke-width="1"/>
+            <circle cx="150" cy="150" r="4" fill="#fe4d01"/>
+            <circle cx="150" cy="150" r="10" fill="none" stroke="rgba(254,77,1,0.4)" stroke-width="1"/>
+          </svg>
+        </div>
+        <div class="vignette-top"></div>
+        <div class="vignette-bot"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="badge fade-up">
+          <span class="dot-wrap"><span class="dot-ping"></span><span class="dot"></span></span>
+          <span class="badge-label">Em desenvolvimento</span>
+        </div>
+        <h1 class="hero-title fade-up" style="animation-delay:80ms">
+          Uma nova forma de <span class="brand">encontrar moda</span><br />está chegando.
+        </h1>
+        <p class="hero-lead fade-up" style="animation-delay:160ms">
+          A Easy Dress está criando uma nova experiência para conectar pessoas às lojas e produtos que procuram, de forma mais simples, próxima e inteligente.
+        </p>
+        <p class="hero-sub fade-up" style="animation-delay:220ms">
+          Estamos preparando cada detalhe. Em breve, você poderá conhecer a experiência completa.
+        </p>
+        <div class="cta-row fade-up" style="animation-delay:300ms">
+          <a class="btn-primary" href="https://www.instagram.com/easydressbr?igsh=MWlpZnZkZWgyNXR2bw==" target="_blank" rel="noreferrer noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            Acompanhe no Instagram
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </a>
+          <a class="btn-outline" href="https://wa.me/5531987934702?" target="_blank" rel="noreferrer noopener">Fale com a Easy Dress</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Value -->
+    <section class="section">
+      <div class="container">
+        <div class="value-head">
+          <div class="kicker">
+            <span class="kicker-line"></span>
+            <span class="kicker-label">Proposta</span>
+          </div>
+          <h2 class="h2">Moda, tecnologia e <span class="brand">proximidade</span>.</h2>
+          <p class="lead">Estamos desenvolvendo uma experiência pensada para tornar a descoberta de moda mais simples e aproximar consumidores das lojas físicas ao seu redor.</p>
+        </div>
+
+        <ul class="value-grid">
+          <li class="value-item">
+            <div class="value-meta"><span class="value-num">— 01</span><span class="value-rule"></span></div>
+            <h3 class="value-title">Descubra</h3>
+            <p class="value-text">Encontre produtos e novas possibilidades.</p>
+          </li>
+          <li class="value-item">
+            <div class="value-meta"><span class="value-num">— 02</span><span class="value-rule"></span></div>
+            <h3 class="value-title">Conecte-se</h3>
+            <p class="value-text">Aproxime-se de lojas e experiências relevantes.</p>
+          </li>
+          <li class="value-item">
+            <div class="value-meta"><span class="value-num">— 03</span><span class="value-rule"></span></div>
+            <h3 class="value-title">Explore</h3>
+            <p class="value-text">Descubra moda de forma mais prática e encontre novas opções ao seu redor.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Development status -->
+    <section class="section">
+      <div class="status-glow" aria-hidden="true"></div>
+      <div class="status-inner">
+        <span class="status-kicker">Próximo capítulo</span>
+        <h2 class="h2">Estamos construindo o <span class="brand">próximo capítulo</span> da Easy Dress.</h2>
+        <p class="lead" style="margin-left:auto;margin-right:auto">Nossa equipe está trabalhando para transformar essa visão em uma experiência real. O lançamento está se aproximando.</p>
+        <div class="status-badge">
+          <span class="status-dot-wrap"><span class="status-dot-ping"></span><span class="status-dot"></span></span>
+          <span class="status-badge-label">Desenvolvimento em andamento</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section" style="border-top:0;padding-top:80px">
+      <div class="divider" aria-hidden="true"></div>
+      <div class="cta-final">
+        <h2 class="h2">Quer acompanhar o que <span class="brand">vem por aí</span>?</h2>
+        <p class="lead" style="margin-left:auto;margin-right:auto">Siga a Easy Dress e acompanhe as próximas novidades.</p>
+        <div style="margin-top:36px">
+          <a class="btn-primary" style="width:auto;padding:0 32px" href="https://www.instagram.com/easydressbr?igsh=MWlpZnZkZWgyNXR2bw==" target="_blank" rel="noreferrer noopener">
+            Acompanhar novidades
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="easydress-logo.png" alt="Easy Dress" draggable="false" />
+        <span class="footer-sep"></span>
+        <span class="footer-tag">Moda e tecnologia mais perto de você.</span>
+      </div>
+      <div class="footer-links">
+        <p class="footer-copy">© 2026 Easy Dress. Todos os direitos reservados.</p>
+        <div class="footer-nav">
+          <a href="https://www.instagram.com/easydressbr?igsh=MWlpZnZkZWgyNXR2bw==" target="_blank" rel="noreferrer noopener">Instagram</a>
+          <a href="https://wa.me/5531987934702?" target="_blank" rel="noreferrer noopener">Contato</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
